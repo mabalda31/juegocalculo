@@ -1,0 +1,29 @@
+{
+  "preguntas": [
+	{
+	  "pregunta": "¿Cuál es la integral de 1 / (x^2 + 1) dx?",
+	  "opciones": ["arctan(x) + C", "ln(x^2 + 1) + C", "1/x + C"],
+	  "correcta": "arctan(x) + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de x / (x^2 + 1) dx?",
+	  "opciones": ["(1/2)ln(x^2 + 1) + C", "arctan(x) + C", "ln(x) + C"],
+	  "correcta": "(1/2)ln(x^2 + 1) + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de 1 / √(x^2 + 1) dx?",
+	  "opciones": ["ln|x + √(x^2 + 1)| + C", "arcsen(x) + C", "1/(x^2 + 1) + C"],
+	  "correcta": "ln|x + √(x^2 + 1)| + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de sec(x)·tan(x) dx?",
+	  "opciones": ["sec(x) + C", "tan(x) + C", "cot(x) + C"],
+	  "correcta": "sec(x) + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de 1 / √(x^2 - 1) dx?",
+	  "opciones": ["ln|x + √(x^2 - 1)| + C", "arctan(x) + C", "arcsen(x) + C"],
+	  "correcta": "ln|x + √(x^2 - 1)| + C"
+	}
+  ]
+}

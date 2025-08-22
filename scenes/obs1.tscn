@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://c65cw8m63e11s"]
+
+[ext_resource type="Texture2D" uid="uid://cncvvycdvnoa3" path="res://assets/cosas/Imagen_de_WhatsApp_2025-07-23_a_las_22.46.52_ccf7361d-removebg-preview.png" id="1_gsu87"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4q30l"]
+size = Vector2(45.6877, 56.9611)
+
+[node name="Barrel" type="Area2D"]
+position = Vector2(573, 331)
+rotation = -0.261799
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(-21.1996, 5.70761)
+rotation = 0.743825
+scale = Vector2(0.181048, 0.154214)
+texture = ExtResource("1_gsu87")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-21.0678, 5.52246)
+rotation = 0.709428
+shape = SubResource("RectangleShape2D_4q30l")

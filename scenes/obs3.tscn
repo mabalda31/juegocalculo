@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://btdxpemlmwebw"]
+
+[ext_resource type="Texture2D" uid="uid://chmemivgct7kq" path="res://assets/cosas/Imagen_de_WhatsApp_2025-07-23_a_las_22.58.50_1b025f16-removebg-preview.png" id="1_c6xkf"]
+
+[node name="Stump" type="Area2D"]
+position = Vector2(585, 229)
+scale = Vector2(1.39272, 0.470977)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(-44.6327, -29.2839)
+rotation = 1.09454
+scale = Vector2(0.307188, 0.290221)
+texture = ExtResource("1_c6xkf")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(17.2325, -25.479)
+scale = Vector2(4, 4)
+polygon = PackedVector2Array(-3.05158, 2.65405, -21.5406, 10.0854, -28.5, -4.5, -8.75, -12.5, -5.38515, -5.30812)

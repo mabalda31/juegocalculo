@@ -1,0 +1,29 @@
+{
+  "preguntas": [
+	{
+	  "pregunta": "¿Cuál es la integral de e^x dx?",
+	  "opciones": ["ln|x| + C", "e^x + C", "1/x + C"],
+	  "correcta": "e^x + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de sec^2(x) dx?",
+	  "opciones": ["tan(x) + C", "sec(x) + C", "cot(x) + C"],
+	  "correcta": "tan(x) + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de sen(x) dx?",
+	  "opciones": ["-cos(x) + C", "cos(x) + C", "sen(x) + C"],
+	  "correcta": "-cos(x) + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de a^x dx?",
+	  "opciones": ["a^x + C", "(1/ln a)·a^x + C", "x·a^x + C"],
+	  "correcta": "(1/ln a)·a^x + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de 1 / √(1 - x^2) dx?",
+	  "opciones": ["arcsen(x) + C", "arccos(x) + C", "arctan(x) + C"],
+	  "correcta": "arcsen(x) + C"
+	}
+  ]
+}

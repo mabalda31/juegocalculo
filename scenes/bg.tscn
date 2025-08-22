@@ -1,0 +1,71 @@
+[gd_scene load_steps=8 format=3 uid="uid://bpkphu8qj137m"]
+
+[ext_resource type="Texture2D" uid="uid://ccsy5evu3gk6s" path="res://assets/Universidad-de-las-Fuerzas-Armadas-ESPE-campus.jpg" id="1_w68nc"]
+[ext_resource type="Texture2D" uid="uid://b72aguq4f3wmi" path="res://assets/cosas/Imagen_de_WhatsApp_2025-07-23_a_las_23.12.59_25f66387-removebg-preview.png" id="2_qd2e1"]
+[ext_resource type="Texture2D" uid="uid://crswye7pdd3lh" path="res://assets/cosas/Imagen_de_WhatsApp_2025-07-23_a_las_23.12.59_faff16e0-removebg-preview.png" id="3_5vsr6"]
+[ext_resource type="Texture2D" uid="uid://cxpkmymouqukq" path="res://assets/cosas/Imagen_de_WhatsApp_2025-07-23_a_las_23.22.51_55396bad-removebg-preview.png" id="4_w68nc"]
+[ext_resource type="Texture2D" uid="uid://dsbyyo2kyeptc" path="res://assets/cosas/Imagen_de_WhatsApp_2025-07-23_a_las_23.22.51_8ef5bed8-removebg-preview (1).png" id="5_bf1jy"]
+[ext_resource type="Texture2D" uid="uid://c1qly6xs46qwe" path="res://assets/EspeNuevaPanorama.png" id="6_bf1jy"]
+[ext_resource type="Texture2D" uid="uid://bxr3c72utk25v" path="res://assets/sasa.jpg" id="7_r6ch1"]
+
+[node name="Bg" type="ParallaxBackground"]
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(4900, 0)
+
+[node name="Sprite2D5" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(-1, 1)
+scale = Vector2(0.562012, 0.478676)
+texture = ExtResource("1_w68nc")
+centered = false
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="ParallaxLayer2"]
+visible = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxLayer2/ParallaxBackground"]
+motion_mirroring = Vector2(2000, 0)
+
+[node name="Sprite2D3" type="Sprite2D" parent="ParallaxLayer2/ParallaxBackground/ParallaxLayer"]
+position = Vector2(102, 439)
+scale = Vector2(0.196, 0.198)
+texture = ExtResource("4_w68nc")
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxLayer2/ParallaxBackground"]
+motion_mirroring = Vector2(4700, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2/ParallaxBackground/ParallaxLayer2"]
+position = Vector2(740, 415)
+scale = Vector2(0.182875, 0.197375)
+texture = ExtResource("2_qd2e1")
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxLayer2/ParallaxBackground"]
+motion_mirroring = Vector2(3500, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="ParallaxLayer2/ParallaxBackground/ParallaxLayer3"]
+position = Vector2(468, 418)
+scale = Vector2(0.179, 0.218)
+texture = ExtResource("3_5vsr6")
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="ParallaxLayer2/ParallaxBackground"]
+motion_mirroring = Vector2(7000, 0)
+
+[node name="Sprite2D4" type="Sprite2D" parent="ParallaxLayer2/ParallaxBackground/ParallaxLayer4"]
+position = Vector2(946, 446)
+scale = Vector2(0.229, 0.237)
+texture = ExtResource("5_bf1jy")
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(4900, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer"]
+position = Vector2(2099.5, 327.5)
+scale = Vector2(0.996316, 1.298)
+texture = ExtResource("6_bf1jy")
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(4905, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3"]
+position = Vector2(3993.5, 326.5)
+scale = Vector2(1.00474, 0.723333)
+texture = ExtResource("7_r6ch1")

@@ -1,0 +1,29 @@
+{
+  "preguntas": [
+	{
+	  "pregunta": "¿Cuánto es la integral de una constante c?",
+	  "opciones": ["c + x", "cx + C", "c/x + C"],
+	  "correcta": "cx + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de x dx?",
+	  "opciones": ["x^2 + C", "(1/2)x^2 + C", "2x + C"],
+	  "correcta": "(1/2)x^2 + C"
+	},
+	{
+	  "pregunta": "¿La integral de cos(x) dx es?",
+	  "opciones": ["sen(x) + C", "cos(x) + C", "-sen(x) + C"],
+	  "correcta": "sen(x) + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de 1/x dx?",
+	  "opciones": ["ln|x| + C", "x ln(x)", "1/x^2 + C"],
+	  "correcta": "ln|x| + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de x^3 dx?",
+	  "opciones": ["(1/3)x^3 + C", "(1/4)x^4 + C", "x^2 + C"],
+	  "correcta": "(1/4)x^4 + C"
+	}
+  ]
+}

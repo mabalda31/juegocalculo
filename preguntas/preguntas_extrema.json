@@ -1,0 +1,29 @@
+{
+  "preguntas": [
+	{
+	  "pregunta": "¿Cuál es la integral de tan(x) dx?",
+	  "opciones": ["-ln|cos(x)| + C", "ln|tan(x)| + C", "1/cos^2(x) + C"],
+	  "correcta": "-ln|cos(x)| + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de cot(x) dx?",
+	  "opciones": ["ln|sin(x)| + C", "-ln|cos(x)| + C", "1/sin^2(x) + C"],
+	  "correcta": "ln|sin(x)| + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de sec(x) dx?",
+	  "opciones": ["ln|sec(x) + tan(x)| + C", "sec(x) + C", "tan(x) + C"],
+	  "correcta": "ln|sec(x) + tan(x)| + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de csc(x) dx?",
+	  "opciones": ["ln|csc(x) - cot(x)| + C", "csc(x) + C", "ln|sin(x)| + C"],
+	  "correcta": "ln|csc(x) - cot(x)| + C"
+	},
+	{
+	  "pregunta": "¿Cuál es la integral de sec(x)·tan(x) dx?",
+	  "opciones": ["sec(x) + C", "tan(x) + C", "cot(x) + C"],
+	  "correcta": "sec(x) + C"
+	}
+  ]
+}

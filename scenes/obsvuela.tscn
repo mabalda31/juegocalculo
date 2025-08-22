@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://crugqy7j4jt4a"]
+
+[ext_resource type="Script" uid="uid://clxtraek406oc" path="res://scenes/obsvuela.gd" id="1_hql2q"]
+[ext_resource type="Texture2D" uid="uid://ceopub567xdum" path="res://assets/img/background/Imagen_de_WhatsApp_2025-07-24_a_las_10.00.06_c58a120b-removebg-preview.png" id="2_qy548"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fqt42"]
+size = Vector2(43, 37)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_s8m3f"]
+radius = 32.0
+height = 84.0
+
+[node name="Bird" type="Area2D"]
+position = Vector2(845, 412)
+script = ExtResource("1_hql2q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-38.5, 0.5)
+shape = SubResource("RectangleShape2D_fqt42")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+position = Vector2(15, 0)
+shape = SubResource("CapsuleShape2D_s8m3f")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(2, -9.53674e-07)
+scale = Vector2(0.208333, 0.216049)
+texture = ExtResource("2_qy548")
